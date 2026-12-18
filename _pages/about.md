@@ -47,6 +47,8 @@ My research interests focus on embodied agents and efficient embodied model arch
 - National Scholarship of China
 - National Special Prize in the Main Competition of the Challenge Cup (one of the seven reporting projects at the closing ceremony)
 - Nanjing University Science and Technology Innovation Scholarship
+- Nanjing University Social Practice Scholarship
+- Suzhou Industrial Park Scholarship
 - International First Prize in the Mathematical Contest in Modeling (MCM/ICM)
 - GeoX Interdisciplinary Project for Young Students, Frontiers Science Center for Critical Earth Material Cycling
 
